@@ -1,0 +1,160 @@
+{
+  "book_id": "indigenous-resurgence-naturalist-local-universal",
+  "title": "The Water That Remembers",
+  "tagline": "When the river's voice is silenced, a woman must speak a language older than words to save what remains.",
+  "target_words": 70000,
+  "actual_words": 68878,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Embodied Cartography vs. Colonial Mapping",
+    "The Agency of the Non-Human",
+    "Resistance as Speaking the Land's Language",
+    "Continuity as a Radical Act"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Thin Pulse",
+      "words": 2860
+    },
+    {
+      "ch": 2,
+      "title": "Words Thicker Than Water",
+      "words": 2850
+    },
+    {
+      "ch": 3,
+      "title": "The Jar on the Table",
+      "words": 2850
+    },
+    {
+      "ch": 4,
+      "title": "The Map of Stories",
+      "words": 2850
+    },
+    {
+      "ch": 5,
+      "title": "Bone Memory",
+      "words": 2850
+    },
+    {
+      "ch": 6,
+      "title": "The Weir's Ghost",
+      "words": 2850
+    },
+    {
+      "ch": 7,
+      "title": "Camas Bulb Dreams",
+      "words": 2850
+    },
+    {
+      "ch": 8,
+      "title": "The Foreman's Yell",
+      "words": 2850
+    },
+    {
+      "ch": 9,
+      "title": "Concrete Rip-Rap",
+      "words": 2850
+    },
+    {
+      "ch": 10,
+      "title": "The Hydrologist's Model",
+      "words": 2850
+    },
+    {
+      "ch": 11,
+      "title": "Laughing Water, Silent Pond",
+      "words": 2850
+    },
+    {
+      "ch": 12,
+      "title": "Willow Withes and Witness",
+      "words": 2850
+    },
+    {
+      "ch": 13,
+      "title": "The Thirty-Seventh Salmon",
+      "words": 2850
+    },
+    {
+      "ch": 14,
+      "title": "A Shiver in the Bones",
+      "words": 2850
+    },
+    {
+      "ch": 15,
+      "title": "The Grammar of Cedar",
+      "words": 2850
+    },
+    {
+      "ch": 16,
+      "title": "Fossil Ripple Marks",
+      "words": 2850
+    },
+    {
+      "ch": 17,
+      "title": "The Green Muscle",
+      "words": 2850
+    },
+    {
+      "ch": 18,
+      "title": "Harmony with Nature Signs",
+      "words": 2850
+    },
+    {
+      "ch": 19,
+      "title": "Speaking River",
+      "words": 2850
+    },
+    {
+      "ch": 20,
+      "title": "The Memory of Rain",
+      "words": 2850
+    },
+    {
+      "ch": 21,
+      "title": "The Cold, Sharp Truth",
+      "words": 2850
+    },
+    {
+      "ch": 22,
+      "title": "Silt and Sediment",
+      "words": 2850
+    },
+    {
+      "ch": 23,
+      "title": "The Record and the Ripple",
+      "words": 2850
+    },
+    {
+      "ch": 24,
+      "title": "The Work of the Water",
+      "words": 2878
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where a character 'speaks' the language of a specific non-human entity (a forest, a stone, a wind pattern) to an uncomprehending authority.",
+      "Create a monologue for Old Tom explaining 'the map of stories' to a child, using a specific local landmark.",
+      "Draft a 'counter-report' from the river's perspective on the impact of the Riverbend Estates, using sensory and ecological data as its argument.",
+      "Write a flashback scene where Kaya's great-grandmother digs for camas bulbs, interweaving the physical action with the cultural and spiritual knowledge embedded in the place."
+    ],
+    "technical": [
+      "Build an interactive 'Story Map' digital tool that layers Indigenous place names, oral history points, and ecological data over a standard GIS map of a contested area.",
+      "Design a 'Language of the Land' lexicon generator: a tool that takes environmental sensor data (water quality, soundscapes, species counts) and outputs poetic, narrative 'translations' based on Indigenous linguistic structures."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Robin Wall Kimmerer (Braiding Sweetgrass)",
+      "Linda Hogan (Dwellings: A Spiritual History of the Living World)",
+      "Barry Lopez (Arctic Dreams)",
+      "Leslie Marmon Silko (Ceremony)"
+    ]
+  },
+  "cover_prompt": "A young indigenous woman, her face etched with determination and ancestral knowledge, presses her palms against the bark of a great, ancient willow whose roots are entwined with luminous, subterranean rivers, performing an act of embodied cartography that makes visible the land's hidden veins and memories. She stands in the shallows of a threatened river at twilight, the water reflecting not the sky but intricate, glowing topographies of the watershed's past and potential futures, with stones that seem to watch and currents that swirl with bioluminescent sediment. In the atmospheric style of Anne Brigman's mythic naturalism and the textured, ecological depth of Rovina Cai's illustrations, blending photographic realism with symbolic, luminous overlay. Book cover framing, centered and intimate portrait composition viewed from a low angle that empowers the subject and merges her form with the tree and water, creating a singular, powerful entity. Ethereal, directional moonlight with a contrasting warmth emanating from the mapped waterways within the land, using a palette of deep indigo, silvery charcoal, moss green, and radiant cerulean and gold for the living cartography. masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
